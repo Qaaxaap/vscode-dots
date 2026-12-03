@@ -245,4 +245,19 @@ in
     version = "1.1.9";
     hash = "sha256-4mihWmKZiyVE73ZMYVAQ82EOCpGW6opSdsMGgEORt6M=";
   })
+  # direnv 集成：打开带 .envrc 的项目时调用 direnv，把环境变量注入终端
+  # 与扩展宿主，状态栏显示状态并提示 direnv allow。
+  (fromOpenVsx {
+    namespace = "mkhl";
+    name = "direnv";
+    version = "0.17.0";
+    hash = "sha256-9sFcfTMeLBGw2ET1snqQ6Uk//D/vcD9AVsZfnUNrWNg=";
+  })
+  # Nix 语言支持：.nix 文件的语法、格式化、补全与 nixpkgs 选项提示。
+  (fromOpenVsx {
+    namespace = "jnoortheen";
+    name = "nix-ide";
+    version = "0.5.13";
+    hash = "sha256-5Jp4slwIFUmbusTZlOw8tDXLEznkVXS7bzZxmRoitY0=";
+  })
 ]
